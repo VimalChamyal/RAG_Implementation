@@ -5,6 +5,7 @@ build/
 dist/
 wheels/
 *.egg-info
+.env
 
 # Virtual environments
 .venv
@@ -22,3 +23,17 @@ data/raw/
 data/processed/
 *.log
 "@ | Set-Content .gitignore
+
+
+.venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+data/raw/
+data/processed/
+data/qdrant_db/
+*.log
